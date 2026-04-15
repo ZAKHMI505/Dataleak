@@ -1,0 +1,17 @@
+{
+  "matching_urls": [
+    "https://www.92go.club/#/wallet",
+    "https://www.92go.club/#/wallet/recharge",
+    "https://www.92go.club/wingo/?game_type=10",
+    "https://www.92go.club/wingo/?game_type=1",
+    "https://www.92go.club/wingo?game_type=5",
+    "https://www.92go.club/wingo/?game_type=3"
+  ],
+  "deposit_url": "https://www.92go.club/wallet/recharge",
+  "login_url": "https://www.92go.club/login",
+  "register_url": "https://www.92go.club/#/register?invitationCode=76177805893",
+  "telegram_url": "https://chat.whatsapp.com/EBHZJaJsGqaKN009GQdNHA",
+  "home_url": "https://www.92go.club//#/",
+  "minimum_deposit": 500,
+  "minimum_deposit_number": 500
+}
